@@ -88,9 +88,9 @@ The project documents the full engineering lifecycle from initial discrete TTL l
 
 - **Mehmet Atabey**  Circuit Design, Prototyping 
 
-- **Serkan karabulut**  Circuit Design, Prototyping, Simulation
+- **Serkan karabulut**  Circuit Design, Prototyping, Simulation, proteus Layout
 
-
+- **Sıla Nur Oruç**  Circuit Design, Prototyping
 
 *Developed for the Electromechanical Systems course at Isparta University of Applied Sciences (ISUBÜ), Department of Mechatronics Engineering.*
 
