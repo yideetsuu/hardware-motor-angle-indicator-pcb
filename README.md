@@ -86,14 +86,6 @@ The project documents the full engineering lifecycle from initial discrete TTL l
 
 
 
-| KiCad Layout (v2) | Toner Transfer | Acid Etching |
-
-| :---: | :---: | :---: |
-
-| ![KiCad Layout](assets/v2_kicad_layout.png) | ![Toner Transfer](assets/fabrication_toner_transfer.jpg) | ![Etching](assets/fabrication_etching.jpg) |
-
-
-
 ## Contributors
 
 - **Süleyman Özyurt**  Circuit Design, KiCad PCB Layout, Simulation 
