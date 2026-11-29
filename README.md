@@ -30,10 +30,6 @@ The project documents the full engineering lifecycle from initial discrete TTL l
 
 
 
-![v2 Proteus Schematic](assets/v2_proteus_schematic.png)
-
-
-
 - **Angle Sensing (`Pins 30, 31, 32`):** A `10 kΩ` linear potentiometer (`WH148`) mechanically coupled to the low-RPM geared DC motor shaft via a flexible coupling outputs an angle-proportional analog voltage into `VIN+` (`Pin 31`), with `VIN-` (`Pin 30`) and `ACOM` (`Pin 32`) tied to `GND`.
 
 - **Calibration (`Pins 35, 36`):** A multi-turn `10 kΩ` Bourns `3296W` trimpot sets `VREF+` (`Pin 36`) to **`1.00 V`**, establishing a `1 mV = 1°` direct linear display scale.
